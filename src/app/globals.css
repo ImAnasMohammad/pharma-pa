@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(0.99 0.01 210); /* Clean white with very subtle sky blue tint */
+  --foreground: oklch(0.2 0.05 250); /* Deep trust blue for text */
+  --primary: oklch(0.5 0.2 250); /* Professional Trust Blue */
+  --primary-foreground: oklch(0.99 0.01 250);
+  --secondary: oklch(0.96 0.02 250); /* Light blue wash */
+  --accent: oklch(0.65 0.2 150); /* Pharmacy Green */
+  --accent-foreground: oklch(0.99 0.01 150);
+  --muted: oklch(0.94 0.01 250);
+  --radius: 1.25rem; /* Softened edges for trust */
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-medical-blue: var(--primary);
+  --color-health-green: var(--accent);
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: inherit;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.card-premium {
+  @apply bg-white rounded-[1.25rem] shadow-sm shadow-[oklch(0.5_0.2_250_/_0.05)] border border-slate-100 p-6 transition-all duration-200 hover:shadow-md hover:shadow-[oklch(0.5_0.2_250_/_0.1)] hover:-translate-y-0.5;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  .print-hidden, .no-print, aside, header, nav, footer:not(.print-block), button:not(.print-block) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    height: 0 !important;
+    width: 0 !important;
+    position: absolute !important;
+    overflow: hidden !important;
+  }
+  
+  body, html {
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  main {
+    margin: 0 !important;
+    padding: 2cm !important; /* Re-add margin via padding to avoid browser headers */
+    width: 100% !important;
+    display: block !important;
+    position: static !important;
+  }
+
+  .glass {
+    background: transparent !important;
+    backdrop-filter: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}

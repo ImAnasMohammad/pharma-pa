@@ -1,0 +1,3 @@
+﻿id	name	address	phone	city	state	created_at
+1	Main Branch - 1	123 Pharma St, hh		New York	Nn	2026-03-16 21:03:24
+6	Guntur	A.T.Agraharam(Guntur)\nRami reddy nagar main road	+917981116123	guntur	Andhra Pradesh	2026-03-25 20:25:51

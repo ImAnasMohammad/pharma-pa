@@ -1,0 +1,6 @@
+﻿id	name	email	role_name	branch_id
+1	Shaik Anas	shaikanas2310@gmail.com	Admin	NULL
+5	admin1	mailforfb08@gmail.com	Employee	NULL
+6	Xerobot	webdevelop143@gmail.com	Customer	NULL
+8	mailforfb	mailforfb083@gmail.com	Employee	NULL
+9	shaik anas	7981116123@pharma.temp	Customer	NULL
